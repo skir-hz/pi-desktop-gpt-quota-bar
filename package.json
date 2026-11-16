@@ -3,7 +3,7 @@
   "private": true,
   "license": "MIT",
   "author": "skir-zh",
-  "repository": "https://github.com/skir-zh/pi-desktop-gpt-quota-bar",
+  "repository": "https://github.com/Meill2486/pi-desktop-gpt-quota-bar",
   "scripts": {
     "test": "node --test tests/*.test.js",
     "test:browser": "node --test tests/browser/*.test.cjs"

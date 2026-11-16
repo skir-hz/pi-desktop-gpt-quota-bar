@@ -6,7 +6,7 @@
   "changelog": "0.1.0：首次公开版本。支持 ChatGPT 5 小时 / 周额度条与详情、多账号独立 OAuth 登录和优先级管理、手工令牌、Codex CLI 只读回退、周额度显示阈值、后台刷新及离线演示模式。",
   "description": "仅支持 ChatGPT 订阅额度：GPT 模型输入栏显示选定 ChatGPT 账号的 5 小时 / 周剩余及重置时间，点击打开额度详情与 ChatGPT 多账号管理。不自动关联或切换宿主账号。",
   "author": "skir-zh",
-  "repository": "https://github.com/skir-zh/pi-desktop-gpt-quota-bar",
+  "repository": "https://github.com/Meill2486/pi-desktop-gpt-quota-bar",
   "license": "MIT",
   "categories": ["productivity"],
   "safetyNotes": "仅查询 ChatGPT。界面不接收令牌，不读取宿主密钥库。独立 OAuth 凭据加密保存于本插件数据目录，密钥同目录，安全依赖系统文件权限而非系统钥匙串；手工令牌由宿主作为普通设置保存。可选 Codex CLI 回退只读 ~/.codex/auth.json。授权期间仅监听 127.0.0.1:1455，结束或超时关闭。联网仅允许 auth.openai.com 和 chatgpt.com；不自动切换宿主账号。",
