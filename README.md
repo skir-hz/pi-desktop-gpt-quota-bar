@@ -79,7 +79,7 @@
 
 需要 PI-Desktop **0.9.0 或更新版本**。
 
-1. 从 [GitHub Releases](https://github.com/Meill2486/pi-desktop-gpt-quota-bar/releases/latest) 下载 `.piplug` 安装包，在插件页 → **安装插件包** 中选择该文件。
+1. 从 [GitHub Releases](https://github.com/skir-hz/pi-desktop-gpt-quota-bar/releases/latest) 下载 `.piplug` 安装包，在插件页 → **安装插件包** 中选择该文件。
 2. 审阅权限并授权（`renderer.extension` 与 `net.fetch` 属高风险）。
 3. 切到名称含 GPT / Codex / ChatGPT 的模型，在输入栏右侧点击额度条。
 
